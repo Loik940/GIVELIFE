@@ -1,3 +1,8 @@
+/**
+ * Composant Footer (Pied de page).
+ * Affiche les informations de contact, les liens rapides, les mentions légales 
+ * et le disclaimer médical nécessaire pour un site lié à la santé.
+ */
 export function Footer() {
   return (
     <footer className="bg-background border-t border-border pt-12 pb-8 md:pt-16 md:pb-8">

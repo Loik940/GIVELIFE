@@ -1,3 +1,8 @@
+/**
+ * Section "État des réserves" (Illustratif).
+ * Affiche les niveaux de stock sanguin par groupe sanguin sous forme de jauges colorées.
+ * Sert à informer et créer un sentiment d'urgence ciblée.
+ */
 import { SectionLabel } from "../components/ui/SectionLabel";
 import { AlertCircle, CheckCircle2, Droplet, TrendingDown } from "lucide-react";
 

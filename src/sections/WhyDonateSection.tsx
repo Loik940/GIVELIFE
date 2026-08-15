@@ -1,5 +1,10 @@
 import { Heart, Droplet, RefreshCw, ArrowRight } from "lucide-react";
 import { Button } from "../components/ui/Button";
+/**
+ * Section "Pourquoi donner".
+ * Cette section a pour but de sensibiliser l'utilisateur à l'impact vital d'un don de sang, 
+ * en utilisant des statistiques marquantes et des arguments émotionnels et sociétaux.
+ */
 import { SectionLabel } from "../components/ui/SectionLabel";
 import whyDonateImg from "../assets/images/why-donate.png";
 

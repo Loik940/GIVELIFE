@@ -1,3 +1,8 @@
+/**
+ * Section "Final CTA" (Call To Action de clôture).
+ * Dernière section de la page invitant l'utilisateur à franchir le pas après avoir lu toutes les informations.
+ * Dirige l'utilisateur vers la section des centres.
+ */
 import { Button } from "../components/ui/Button";
 import { ArrowRight, ArrowUpCircle } from "lucide-react";
 

@@ -1,3 +1,8 @@
+/**
+ * Composant Navbar (Barre de navigation).
+ * Fixé en haut de l'écran, il permet de naviguer rapidement vers les différentes sections de la page.
+ * Gère également le menu burger pour la version mobile.
+ */
 import { useState, useEffect } from "react";
 import { Button } from "../ui/Button";
 import { Menu, X } from "lucide-react";

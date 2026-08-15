@@ -1,3 +1,8 @@
+/**
+ * Section "Éligibilité" (Simulateur interactif).
+ * Permet à l'utilisateur de tester son aptitude indicative au don de sang en répondant à 3 critères simples (âge, poids, délai depuis le dernier don).
+ * Renvoie un résultat (éligible, inéligible ou appel à un professionnel) avec des messages rassurants.
+ */
 import { useState } from "react";
 import { Button } from "../components/ui/Button";
 import { SectionLabel } from "../components/ui/SectionLabel";

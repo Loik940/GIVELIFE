@@ -1,3 +1,8 @@
+/**
+ * Section "FAQ" (Foire Aux Questions).
+ * Regroupe les réponses aux questions les plus fréquentes sous forme d'accordéon interactif.
+ * Aide à lever les dernières peurs ou objections avant de passer à l'action.
+ */
 import { useState } from "react";
 import { SectionLabel } from "../components/ui/SectionLabel";
 import { Plus, Minus } from "lucide-react";

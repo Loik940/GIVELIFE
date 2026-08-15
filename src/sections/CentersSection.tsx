@@ -1,3 +1,8 @@
+/**
+ * Section "Centres de collecte" (Répertoire).
+ * Affiche la liste des 8 centres de don référencés au Bénin.
+ * Inclut un système de filtrage, une vue "Liste" avec fiches détaillées, et une "Carte interactive" Leaflet.
+ */
 import { useState, useMemo, useEffect } from "react";
 import { SectionLabel } from "../components/ui/SectionLabel";
 import { centres } from "../data/centres";

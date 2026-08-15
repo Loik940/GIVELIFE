@@ -1,5 +1,10 @@
 import { ArrowRight, ChevronLeft, ChevronRight, FileText, MapPin, Users } from "lucide-react";
 import { Button } from "../components/ui/Button";
+/**
+ * Section Hero (En-tête).
+ * C'est la première section visible par l'utilisateur. Elle sert d'accroche principale avec un carrousel d'images 
+ * et présente la proposition de valeur de GiveLife pour encourager le premier don de sang.
+ */
 import { useState, useEffect, useRef } from "react";
 
 // Imports directs des images locales

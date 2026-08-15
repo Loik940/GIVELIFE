@@ -1,3 +1,8 @@
+/**
+ * Section "Les étapes du don".
+ * Elle explique visuellement et textuellement les 4 étapes principales d'un don de sang (Accueil, Entretien, Don, Collation)
+ * via un composant interactif (timeline) pour rassurer le primo-donneur et lever l'inconnu.
+ */
 import { useState } from "react";
 import { SectionLabel } from "../components/ui/SectionLabel";
 import { ClipboardList, Stethoscope, Droplet, Coffee, ArrowRight } from "lucide-react";
